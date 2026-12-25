@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV | Mohamed Ahmed Saman</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-i18n="brand">محمد سمان</span></a>
+      <div class="nav-group">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="navHome">الرئيسية</a></li>
+          <li><a href="about.html" data-i18n="navAbout">نبذة</a></li>
+          <li><a href="skills.html" data-i18n="navSkills">المهارات</a></li>
+          <li><a href="projects.html" data-i18n="navProjects">المشاريع</a></li>
+          <li><a class="active" href="cv.html" data-i18n="navCv">السيرة الذاتية</a></li>
+          <li><a href="contact.html" data-i18n="navContact">تواصل</a></li>
+        </ul>
+        <button class="lang-btn" id="langToggle" type="button">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="cv-toolbar">
+      <span class="eyebrow" data-i18n="cvEyebrow" style="margin-bottom:0;"></span>
+      <button class="btn btn-primary" id="printCvBtn" type="button" data-i18n="printBtn"></button>
+    </div>
+
+    <article class="cv-sheet">
+      <div class="cv-header">
+        <div>
+          <h1 data-i18n="cvTitle" style="margin-bottom:6px;"></h1>
+          <p class="lead" data-i18n="cvRole"></p>
+        </div>
+        <p style="color:var(--muted);font-size:0.92rem;" data-i18n="cvContactLine"></p>
+      </div>
+
+      <div class="meta-list" style="margin-bottom:24px;">
+        <div class="meta-row">
+          <span class="meta-key" data-i18n="cvEmailLabel"></span>
+          <span class="meta-val"><a href="mailto:your.email@example.com" style="color:var(--text);text-decoration:none;">mo801151@gmail.com</a></span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-key" data-i18n="cvPhoneLabel"></span>
+          <span class="meta-val" dir="ltr"><a href="tel:+201000000000" style="color:var(--text);text-decoration:none;">+201283197009</a></span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-key" data-i18n="cvGpaLabel"></span>
+          <span class="meta-val" data-i18n="cvGpaValue"></span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-key" data-i18n="cvLinksLabel"></span>
+          <span class="meta-val" style="display:inline-flex;gap:12px;flex-wrap:wrap;">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:none;">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/mohamed-ahmed-76902042b/" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:none;">LinkedIn ↗</a>
+          </span>
+        </div>
+      </div>
+
+      <section class="cv-section">
+        <h2 data-i18n="cvSecSummary"></h2>
+        <p style="color:var(--muted);" data-i18n="cvSummary"></p>
+      </section>
+
+      <section class="cv-section">
+        <h2 data-i18n="cvSecEdu"></h2>
+        <ul class="cv-list">
+          <li><strong data-i18n="cvEduMain"></strong></li>
+        </ul>
+      </section>
+
+      <section class="cv-section">
+        <h2 data-i18n="cvSecSkills"></h2>
+        <div class="chips">
+          <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span>
+          <span class="chip">React</span><span class="chip">C++</span><span class="chip">Python</span>
+          <span class="chip">SQL</span><span class="chip">Git</span><span class="chip">UI / UX</span>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2 data-i18n="cvSecProjects"></h2>
+        <ul class="cv-list">
+          <li data-i18n="cvProj1"></li>
+          <li data-i18n="cvProj2"></li>
+          <li data-i18n="cvProj3"></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy"></span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="navHome"></a>
+        <a href="about.html" data-i18n="navAbout"></a>
+        <a href="skills.html" data-i18n="navSkills"></a>
+        <a href="projects.html" data-i18n="navProjects"></a>
+        <a href="contact.html" data-i18n="navContact"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

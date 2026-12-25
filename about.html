@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Mohamed Ahmed Saman</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-i18n="brand">محمد سمان</span></a>
+      <div class="nav-group">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="navHome">الرئيسية</a></li>
+          <li><a class="active" href="about.html" data-i18n="navAbout">نبذة</a></li>
+          <li><a href="skills.html" data-i18n="navSkills">المهارات</a></li>
+          <li><a href="projects.html" data-i18n="navProjects">المشاريع</a></li>
+          <li><a href="cv.html" data-i18n="navCv">السيرة الذاتية</a></li>
+          <li><a href="contact.html" data-i18n="navContact">تواصل</a></li>
+        </ul>
+        <button class="lang-btn" id="langToggle" type="button">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <span class="eyebrow" data-i18n="aboutEyebrow"></span>
+      <h1 data-i18n="aboutTitle"></h1>
+      <p class="lead" data-i18n="aboutLead"></p>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h2 data-i18n="aboutP1Title"></h2>
+        <p style="color:var(--muted);margin-top:10px;" data-i18n="aboutP1Body"></p>
+      </article>
+      <article class="card">
+        <h2 data-i18n="aboutP2Title"></h2>
+        <p style="color:var(--muted);margin-top:10px;" data-i18n="aboutP2Body"></p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy"></span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="navHome"></a>
+        <a href="skills.html" data-i18n="navSkills"></a>
+        <a href="projects.html" data-i18n="navProjects"></a>
+        <a href="cv.html" data-i18n="navCv"></a>
+        <a href="contact.html" data-i18n="navContact"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Ahmed Saman | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-i18n="brand">محمد سمان</span></a>
+      <div class="nav-group">
+        <ul class="nav-links">
+          <li><a class="active" href="index.html" data-i18n="navHome">الرئيسية</a></li>
+          <li><a href="about.html" data-i18n="navAbout">نبذة</a></li>
+          <li><a href="skills.html" data-i18n="navSkills">المهارات</a></li>
+          <li><a href="projects.html" data-i18n="navProjects">المشاريع</a></li>
+          <li><a href="cv.html" data-i18n="navCv">السيرة الذاتية</a></li>
+          <li><a href="contact.html" data-i18n="navContact">تواصل</a></li>
+        </ul>
+        <button class="lang-btn" id="langToggle" type="button">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-grid">
+      <div>
+        <span class="eyebrow" data-i18n="homeEyebrow">الإسكندرية • 20 سنة • جاهز للتدريب والعمل</span>
+        <h1 data-i18n="homeTitle">محمد أحمد سمان</h1>
+        <p class="lead" data-i18n="homeLead"></p>
+        <div class="actions">
+          <a class="btn btn-primary" href="projects.html" data-i18n="ctaProjects">استعراض المشاريع</a>
+          <a class="btn btn-secondary" href="about.html" data-i18n="ctaAbout">صفحة نبذة</a>
+          <a class="btn btn-secondary" href="contact.html" data-i18n="ctaContact">تواصل معي</a>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h2 data-i18n="cardProfile">بطاقة تعريف</h2>
+        <div class="meta-list">
+          <div class="meta-row"><span class="meta-key" data-i18n="kUni"></span><span class="meta-val" data-i18n="vUni"></span></div>
+          <div class="meta-row"><span class="meta-key" data-i18n="kProg"></span><span class="meta-val" data-i18n="vProg"></span></div>
+          <div class="meta-row"><span class="meta-key" data-i18n="kAge"></span><span class="meta-val" data-i18n="vAge"></span></div>
+          <div class="meta-row"><span class="meta-key" data-i18n="kCity"></span><span class="meta-val" data-i18n="vCity"></span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top: 56px;">
+      <h2 data-i18n="secHighlights" style="margin-bottom: 18px;"></h2>
+      <div class="grid-3">
+        <article class="card"><h3 data-i18n="h1Title"></h3><p style="color:var(--muted);margin-top:8px;" data-i18n="h1Desc"></p></article>
+        <article class="card"><h3 data-i18n="h2Title"></h3><p style="color:var(--muted);margin-top:8px;" data-i18n="h2Desc"></p></article>
+        <article class="card"><h3 data-i18n="h3Title"></h3><p style="color:var(--muted);margin-top:8px;" data-i18n="h3Desc"></p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy"></span>
+      <div class="footer-links">
+        <a href="about.html" data-i18n="navAbout"></a>
+        <a href="skills.html" data-i18n="navSkills"></a>
+        <a href="projects.html" data-i18n="navProjects"></a>
+        <a href="cv.html" data-i18n="navCv"></a>
+        <a href="contact.html" data-i18n="navContact"></a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
